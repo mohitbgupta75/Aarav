@@ -26,3 +26,23 @@ Whenever analyzing papers or updating the workbook:
 7. Include relevant scientific citations and evidence IDs.
 
 Do not invent resolutions when evidence is insufficient.
+
+## Mandatory Excel Safety
+
+Before modifying any research workbook, follow the
+Mandatory Workbook Editing Safety Protocol defined in:
+
+.github/skills/excel-research-management/SKILL.md
+
+Never modify the authoritative workbook directly during
+intermediate processing.
+
+All changes must be performed on an isolated working copy,
+validated, and committed only after successful verification.
+
+If workbook integrity cannot be established, stop the update
+and report the problem.
+
+These requirements apply to all scientific research workflows,
+including literature analysis, evidence classification,
+species-summary consolidation, and U/V recalculation.
