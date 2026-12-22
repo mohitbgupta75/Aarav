@@ -1,0 +1,2 @@
+# Entomology Copilot agent
+Copy `.github/agents` and `.github/skills` into your VS Code repository. Open Copilot Chat in Agent mode and select `entomology-research` if available. Place the current workbook in a local data folder and ask: "Audit the current workbook for duplicate evidence and summary discrepancies without modifying it." Review proposed classifications before authorizing writes. Historical references are included, but scientific claims still require primary source verification.
