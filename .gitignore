@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Aarav/FileContentIndex/2428bf6a-d06a-44c7-a73b-8ad5d823b5c1.vsidx
+/.vs/Aarav/FileContentIndex/2bd13607-1cb5-4f30-89d9-310c4953667d.vsidx
+/.vs/Aarav/FileContentIndex/2ddf192a-540e-4f7b-ad28-47088a8a4e42.vsidx
+/.vs/Aarav/FileContentIndex/6838575e-f881-4f29-a36e-47ec795fd73d.vsidx
+/.vs/Aarav/FileContentIndex/74b92b1b-adfc-4953-9608-27ad30afb6cf.vsidx
+/.vs/slnx.sqlite
+/.vs/Aarav/FileContentIndex/de884aee-339d-40f1-9f5c-5990f22a2dfc.vsidx
+*.vsidx
