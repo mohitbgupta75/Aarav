@@ -49,6 +49,15 @@ of all existing workbook features has been independently verified.
 
 Read-only analysis using openpyxl is permitted.
 
+Python environment: always run Python with the `adapter3` conda
+environment, calling its interpreter by full path:
+
+`C:\ProgramData\miniconda3\envs\adapter3\python.exe`
+
+It provides pywin32 (win32com), openpyxl and pdfplumber. The `python`
+and `python3` commands on PATH are only Windows Store stubs, and conda
+activation does not persist between commands.
+
 ### 3. Prevent unintended Excel saves
 
 When using Excel COM automation:

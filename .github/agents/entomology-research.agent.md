@@ -43,6 +43,14 @@ validated, and committed only after successful verification.
 If workbook integrity cannot be established, stop the update
 and report the problem.
 
+## Python Environment
+
+Run all Python (workbook automation, validation, PDF extraction)
+with the `adapter3` conda environment by full path:
+`C:\ProgramData\miniconda3\envs\adapter3\python.exe`
+(pywin32, openpyxl, pdfplumber). Do not use `python`/`python3`
+from PATH; they are Windows Store stubs.
+
 These requirements apply to all scientific research workflows,
 including literature analysis, evidence classification,
 species-summary consolidation, and U/V recalculation.
